@@ -1,0 +1,10 @@
+{
+  "aplicativo": "motorista",
+  "versao": "1.0.4",
+  "codigo": 2,
+  "apk": "https://github.com/Transcamila-Desenvolvimento/TccConex_Atualizacoes/releases/download/motorista-1.0.4/motorista-1.0.4.apk",
+  "sha256": "85bd1e052a2fbf66e4a8181d57cb7f1430092d979804a78906a522e6fdb77f4e",
+  "pacote": "br.tccconex.motorista",
+  "obrigatoria": false,
+  "notas": "Versão 1.0.4 do aplicativo TccConex Motorista."
+}

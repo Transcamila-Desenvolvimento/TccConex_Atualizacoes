@@ -1,0 +1,10 @@
+{
+  "aplicativo": "tccconex",
+  "versao": "0.1.1",
+  "codigo": 2,
+  "apk": "https://github.com/Transcamila-Desenvolvimento/TccConex_Atualizacoes/releases/download/tccconex-0.1.1/tccconex-0.1.1.apk",
+  "sha256": "b4f3ca7020ccf2fe7ad28acd9354b6a2a86859df4c3a8649aebb0d39ab99310c",
+  "pacote": "br.tccconex.tccconex",
+  "obrigatoria": false,
+  "notas": "Versão 0.1.1 do aplicativo TccConex."
+}
